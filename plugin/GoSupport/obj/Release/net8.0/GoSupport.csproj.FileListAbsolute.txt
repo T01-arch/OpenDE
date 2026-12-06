@@ -1,0 +1,14 @@
+F:\OpenBench\publish\plugins\GoSupport\GoSupport.deps.json
+F:\OpenBench\publish\plugins\GoSupport\GoSupport.runtimeconfig.json
+F:\OpenBench\publish\plugins\GoSupport\GoSupport.dll
+F:\OpenBench\publish\plugins\GoSupport\GoSupport.pdb
+F:\OpenBench\src\Plugins\GoSupport\obj\Release\net8.0\GoSupport.csproj.AssemblyReference.cache
+F:\OpenBench\src\Plugins\GoSupport\obj\Release\net8.0\GoSupport.GeneratedMSBuildEditorConfig.editorconfig
+F:\OpenBench\src\Plugins\GoSupport\obj\Release\net8.0\GoSupport.AssemblyInfoInputs.cache
+F:\OpenBench\src\Plugins\GoSupport\obj\Release\net8.0\GoSupport.AssemblyInfo.cs
+F:\OpenBench\src\Plugins\GoSupport\obj\Release\net8.0\GoSupport.csproj.CoreCompileInputs.cache
+F:\OpenBench\src\Plugins\GoSupport\obj\Release\net8.0\GoSupport.dll
+F:\OpenBench\src\Plugins\GoSupport\obj\Release\net8.0\refint\GoSupport.dll
+F:\OpenBench\src\Plugins\GoSupport\obj\Release\net8.0\GoSupport.pdb
+F:\OpenBench\src\Plugins\GoSupport\obj\Release\net8.0\GoSupport.genruntimeconfig.cache
+F:\OpenBench\src\Plugins\GoSupport\obj\Release\net8.0\ref\GoSupport.dll
